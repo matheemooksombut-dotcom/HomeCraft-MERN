@@ -1,0 +1,17 @@
+{
+  "name": "homecraft-mern",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Animated MERN home design showroom with room detail designer.",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "client": "npm run dev --prefix client",
+    "server": "npm run dev --prefix server",
+    "build": "npm run build --prefix client",
+    "seed": "npm run seed --prefix server",
+    "install:all": "npm install && npm install --prefix client && npm install --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
